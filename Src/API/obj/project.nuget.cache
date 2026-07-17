@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "P5o5vMkUD8k=",
+  "dgSpecHash": "H+PlwxSCB50=",
   "success": true,
-  "projectFilePath": "D:\\Transflower\\Product_Management\\Src\\API\\API.csproj",
+  "projectFilePath": "D:\\Transflower\\Product_Management\\src\\API\\API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\prani\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\prani\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",

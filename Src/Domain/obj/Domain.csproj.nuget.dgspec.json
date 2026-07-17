@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Transflower\\Product_Management\\Src\\Domain\\Domain.csproj": {}
+    "D:\\Transflower\\Product_Management\\src\\Domain\\Domain.csproj": {}
   },
   "projects": {
-    "D:\\Transflower\\Product_Management\\Src\\Domain\\Domain.csproj": {
+    "D:\\Transflower\\Product_Management\\src\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Transflower\\Product_Management\\Src\\Domain\\Domain.csproj",
+        "projectUniqueName": "D:\\Transflower\\Product_Management\\src\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "D:\\Transflower\\Product_Management\\Src\\Domain\\Domain.csproj",
+        "projectPath": "D:\\Transflower\\Product_Management\\src\\Domain\\Domain.csproj",
         "packagesPath": "C:\\Users\\prani\\.nuget\\packages\\",
-        "outputPath": "D:\\Transflower\\Product_Management\\Src\\Domain\\obj\\",
+        "outputPath": "D:\\Transflower\\Product_Management\\src\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

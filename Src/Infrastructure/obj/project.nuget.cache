@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "kkP5w6dEuI4=",
+  "dgSpecHash": "MndWTFwpHA4=",
   "success": true,
-  "projectFilePath": "D:\\Transflower\\Product_Management\\Src\\Infrastructure\\Infrastructure.csproj",
+  "projectFilePath": "D:\\Transflower\\Product_Management\\src\\Infrastructure\\Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\prani\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\prani\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
