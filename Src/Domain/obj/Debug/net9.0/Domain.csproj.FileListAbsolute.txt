@@ -9,3 +9,4 @@ D:\Transflower\Product_Management\src\Domain\obj\Debug\net9.0\Domain.dll
 D:\Transflower\Product_Management\src\Domain\obj\Debug\net9.0\refint\Domain.dll
 D:\Transflower\Product_Management\src\Domain\obj\Debug\net9.0\Domain.pdb
 D:\Transflower\Product_Management\src\Domain\obj\Debug\net9.0\ref\Domain.dll
+D:\Transflower\Product_Management\src\Domain\obj\Debug\net9.0\Domain.sourcelink.json

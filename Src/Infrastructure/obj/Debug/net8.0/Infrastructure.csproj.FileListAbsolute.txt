@@ -12,3 +12,9 @@ D:\Transflower\Product_Management\src\Infrastructure\obj\Debug\net8.0\refint\Inf
 D:\Transflower\Product_Management\src\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
 D:\Transflower\Product_Management\src\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
 D:\Transflower\Product_Management\src\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+D:\Transflower\Product_Management\src\Infrastructure\obj\Debug\net8.0\Infrastructure.sourcelink.json
+D:\Transflower\Product_Management\src\Infrastructure\bin\Debug\net8.0\Application.dll
+D:\Transflower\Product_Management\src\Infrastructure\bin\Debug\net8.0\Domain.dll
+D:\Transflower\Product_Management\src\Infrastructure\bin\Debug\net8.0\Application.pdb
+D:\Transflower\Product_Management\src\Infrastructure\bin\Debug\net8.0\Domain.pdb
+D:\Transflower\Product_Management\src\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date

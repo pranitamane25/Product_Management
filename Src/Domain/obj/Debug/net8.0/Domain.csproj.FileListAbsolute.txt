@@ -1,0 +1,12 @@
+D:\Transflower\Product_Management\src\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Transflower\Product_Management\src\Domain\bin\Debug\net8.0\Domain.dll
+D:\Transflower\Product_Management\src\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Transflower\Product_Management\src\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Transflower\Product_Management\src\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Transflower\Product_Management\src\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Transflower\Product_Management\src\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Transflower\Product_Management\src\Domain\obj\Debug\net8.0\Domain.sourcelink.json
+D:\Transflower\Product_Management\src\Domain\obj\Debug\net8.0\Domain.dll
+D:\Transflower\Product_Management\src\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Transflower\Product_Management\src\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Transflower\Product_Management\src\Domain\obj\Debug\net8.0\ref\Domain.dll

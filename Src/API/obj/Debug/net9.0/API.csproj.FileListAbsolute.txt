@@ -30,3 +30,4 @@ D:\Transflower\Product_Management\src\API\obj\Debug\net9.0\refint\API.dll
 D:\Transflower\Product_Management\src\API\obj\Debug\net9.0\API.pdb
 D:\Transflower\Product_Management\src\API\obj\Debug\net9.0\API.genruntimeconfig.cache
 D:\Transflower\Product_Management\src\API\obj\Debug\net9.0\ref\API.dll
+D:\Transflower\Product_Management\src\API\obj\Debug\net9.0\API.sourcelink.json
