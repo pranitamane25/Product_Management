@@ -1,9 +1,11 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Product_Management.Application.DTOs;
 using Product_Management.Application.Interfaces;
 
 namespace Product_Management.API.Controllers;
 
+[Authorize]
 [ApiController]
 [Route("api/[controller]")]
 public class ItemController : ControllerBase
@@ -62,6 +64,7 @@ public class ItemController : ControllerBase
     }
 
     // POST: api/Item
+    [Authorize(Roles = "Admin")]
     [HttpPost]
     public async Task<IActionResult> CreateItem(CreateItemDto createItemDto)
     {
@@ -79,6 +82,7 @@ public class ItemController : ControllerBase
     }
 
     // PUT: api/Item/5
+    [Authorize(Roles = "Admin")]
     [HttpPut("{id}")]
     public async Task<IActionResult> UpdateItem(int id, UpdateItemDto updateItemDto)
     {
@@ -101,6 +105,7 @@ public class ItemController : ControllerBase
     }
 
     // DELETE: api/Item/5
+    [Authorize(Roles = "Admin")]
     [HttpDelete("{id}")]
     public async Task<IActionResult> DeleteItem(int id)
     {

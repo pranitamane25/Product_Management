@@ -1,9 +1,11 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Product_Management.Application.DTOs;
 using Product_Management.Application.Interfaces;
 
 namespace Product_Management.API.Controllers;
 
+[Authorize]
 [ApiController]
 [Route("api/[controller]")]
 public class ProductController : ControllerBase
@@ -20,7 +22,13 @@ public class ProductController : ControllerBase
     public async Task<IActionResult> GetAllProducts()
     {
         var products = await _productService.GetAllProductsAsync();
-        return Ok(products);
+
+        return Ok(new
+        {
+            Success = true,
+            Message = "Products retrieved successfully.",
+            Data = products
+        });
     }
 
     // GET: api/Product/5
@@ -33,14 +41,21 @@ public class ProductController : ControllerBase
         {
             return NotFound(new
             {
+                Success = false,
                 Message = $"Product with Id {id} not found."
             });
         }
 
-        return Ok(product);
+        return Ok(new
+        {
+            Success = true,
+            Message = "Product retrieved successfully.",
+            Data = product
+        });
     }
 
     // POST: api/Product
+    [Authorize(Roles = "Admin")]
     [HttpPost]
     public async Task<IActionResult> CreateProduct(CreateProductDto createProductDto)
     {
@@ -49,10 +64,16 @@ public class ProductController : ControllerBase
         return CreatedAtAction(
             nameof(GetProductById),
             new { id = product.Id },
-            product);
+            new
+            {
+                Success = true,
+                Message = "Product created successfully.",
+                Data = product
+            });
     }
 
     // PUT: api/Product/5
+    [Authorize(Roles = "Admin")]
     [HttpPut("{id}")]
     public async Task<IActionResult> UpdateProduct(int id, UpdateProductDto updateProductDto)
     {
@@ -62,17 +83,20 @@ public class ProductController : ControllerBase
         {
             return NotFound(new
             {
+                Success = false,
                 Message = $"Product with Id {id} not found."
             });
         }
 
         return Ok(new
         {
+            Success = true,
             Message = "Product updated successfully."
         });
     }
 
     // DELETE: api/Product/5
+    [Authorize(Roles = "Admin")]
     [HttpDelete("{id}")]
     public async Task<IActionResult> DeleteProduct(int id)
     {
@@ -82,12 +106,14 @@ public class ProductController : ControllerBase
         {
             return NotFound(new
             {
+                Success = false,
                 Message = $"Product with Id {id} not found."
             });
         }
 
         return Ok(new
         {
+            Success = true,
             Message = "Product deleted successfully."
         });
     }
