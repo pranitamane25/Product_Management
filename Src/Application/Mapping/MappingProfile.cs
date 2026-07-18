@@ -1,22 +1,21 @@
 using AutoMapper;
 using Product_Management.Application.DTOs;
 using Product_Management.Domain.Entities;
-using Product_Management.Application.item;
 
 namespace Product_Management.Application.Mapping;
 
-public class ProductProfile : Profile
+public class MappingProfile : Profile
 {
-    public ProductProfile()
+    public MappingProfile()
     {
         // Product
-        CreateMap<Product, ProductDto>().ReverseMap();
-
+        CreateMap<Product, ProductDto>();
         CreateMap<CreateProductDto, Product>();
-
         CreateMap<UpdateProductDto, Product>();
 
         // Item
-        CreateMap<Item, ItemDto>().ReverseMap();
+        CreateMap<Item, ItemDto>();
+        CreateMap<CreateItemDto, Item>();
+        CreateMap<UpdateItemDto, Item>();
     }
 }

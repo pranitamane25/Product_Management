@@ -9,5 +9,5 @@ public class Item
     public int Quantity { get; set; }
 
     // Navigation Property
-    public Product? Product { get; set; }
+    public Product Product { get; set; } = null!;
 }

@@ -14,10 +14,17 @@ public class ApplicationDbContext : DbContext
 
     public DbSet<Item> Items => Set<Item>();
 
-    protected override void OnModelCreating(ModelBuilder modelBuilder)
+   protected override void OnModelCreating(ModelBuilder modelBuilder)
 {
     base.OnModelCreating(modelBuilder);
 
-    modelBuilder.ApplyConfigurationsFromAssembly(typeof(ApplicationDbContext).Assembly);
+    modelBuilder.Entity<Product>().ToTable("Product");
+
+    modelBuilder.Entity<Item>().ToTable("Item");
+
+    modelBuilder.Entity<Item>()
+        .HasOne(i => i.Product)
+        .WithMany(p => p.Items)
+        .HasForeignKey(i => i.ProductId);
 }
 }
